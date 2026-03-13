@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ForgotPass</title>
+</head>
+<body>
+    <div id="screen-forgot" class="screen">
+    <div class="auth-card">
+      <a class="back-link" href="index.html">← Back to login</a>
+
+      <div class="screen-title">Reset password</div>
+      <div class="screen-subtitle">We'll send a reset link to your inbox</div>
+
+      <div class="info-box">
+        <span class="info-icon">ℹ️</span>
+        <span>Enter the email address associated with your account and we'll send you a link to reset your password. The link will expire in 15 minutes.</span>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="forgot-email" class="form-control" placeholder="you@example.com"/>
+      </div>
+
+      <button class="btn-primary-custom" onclick="sendReset()">Send Reset Link</button>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
