@@ -11,45 +11,50 @@
       <div class="auth-card">
         <div class="screen-title">Welcome back</div>
         <div class="screen-subtitle">Sign in to your account to continue</div>
-
-        <div class="form-group">
-          <label>Email</label>
-          <input
-            type="email"
-            class="form-control"
-            placeholder="you@example.com"
-          />
-        </div>
-
-        <div class="form-group">
-          <label>Username</label>
-          <input type="text" class="form-control" placeholder="Username" />
-        </div>
-
-        <div class="form-group">
-          <label>Password</label>
-          <div class="input-icon-wrap">
+        <form id="loginForm">
+          <div class="form-group">
+            <label>Email</label>
             <input
-              type="password"
-              id="login-pw"
+              type="email"
               class="form-control"
-              placeholder="••••••••"
+              id="email"
+              placeholder="you@example.com"
             />
-            <span
-              class="input-icon toggle-pw"
-              onclick="togglePw('login-pw', this)"
-              >👁</span
-            >
           </div>
-        </div>
 
-        <div class="forgot-row">
-          <a href="ForgotPass.html" class="auth-link">Forgot password?</a>
-        </div>
+          <div class="form-group">
+            <label>Username</label>
+            <input
+              type="text"
+              class="form-control"
+              id="username"
+              placeholder="Username"
+            />
+          </div>
 
-        <button class="btn-primary-custom" onclick="show('login')">
-          Sign In
-        </button>
+          <div class="form-group">
+            <label>Password</label>
+            <div class="input-icon-wrap">
+              <input
+                type="password"
+                id="login-pw"
+                class="form-control"
+                placeholder="••••••••"
+              />
+              <span
+                class="input-icon toggle-pw"
+                onclick="togglePw('login-pw', this)"
+                >👁</span
+              >
+            </div>
+            <div id="loginMessage"></div>
+          </div>
+          <div class="forgot-row">
+            <a href="ForgotPass.html" class="auth-link">Forgot password?</a>
+          </div>
+
+          <button class="btn-primary-custom" type="submit">Sign In</button>
+        </form>
 
         <div class="divider">or</div>
 
@@ -59,5 +64,6 @@
         </div>
       </div>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
